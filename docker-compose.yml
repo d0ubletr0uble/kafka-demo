@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  kafka:
+    image: apache/kafka-native:4.1.1
+    hostname: kafka
+    container_name: kafka
+    ports:
+      - "9092:9092"
